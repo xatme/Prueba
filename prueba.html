@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil Estilo Instagram</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: url(https://xatimg.com/image/E4gI5Ee5Mg0e.png) no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+    }
+    .ig-wrapper {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: rgba(255, 255, 255, .95);
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, .3);
+    }
+    .profile-top {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #cacaca;
+      object-fit: cover;
+    }
+    .profile-info {
+      flex: 1;
+    }
+    .profile-info h2 {
+      font-size: 24px;
+      margin: 0;
+    }
+    .profile-info .stats {
+      margin: 10px 0;
+      font-size: 14px;
+    }
+    a.follow-link {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+    .follow-btn {
+      background: #484a4c;
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .highlights {
+      display: flex;
+      gap: 15px;
+      margin: 25px 0;
+      position: relative;
+    }
+    .highlight-link {
+      display: inline-block;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #ccc;
+      width: 70px;
+      height: 70px;
+      cursor: pointer;
+    }
+    .highlight-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-container {
+      max-height: 500px;
+      overflow-y: scroll;
+      padding-right: 10px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 5px;
+      object-fit: cover;
+      cursor: pointer;
+    }
+
+    .gallery img:active {
+      transform: scale(0.97);
+      transition: transform 0.1s ease;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      padding-top: 60px;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: rgba(0, 0, 0, .9);
+    }
+    .modal-content {
+      margin: auto;
+      display: block;
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 10px;
+      animation: zoomIn 0.3s ease;
+    }
+    @keyframes zoomIn {
+      from {
+        transform: scale(0.7);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+    .close {
+      position: absolute;
+      top: 30px;
+      right: 35px;
+      color: #fff;
+      font-size: 40px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .3s;
+      z-index: 10000;
+    }
+    .close:hover {
+      color: #bbb;
+    }
+
+    .nav-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 50px;
+      color: white;
+      cursor: pointer;
+      padding: 20px;
+      z-index: 9999;
+      user-select: none;
+      transition: 0.3s;
+    }
+    .nav-arrow:hover {
+      color: #bbb;
+    }
+    .prev {
+      left: 20px;
+    }
+    .next {
+      right: 20px;
+    }
+
+    .credit {
+      text-align: center;
+      font-size: 12px;
+      color: #888;
+      margin-top: 40px;
+    }
+
+    .floating-box {
+      position: absolute;
+      top: 10px;
+      left: 170px;
+      background: rgba(255,255,255,0.85);
+      padding: 10px 15px;
+      border-radius: 12px;
+      box-shadow: 0 5px 1px rgba(0,0,0,0.2);
+      font-size: 13px;
+      max-width: px;
+      animation: fadeInPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes fadeInPulse {
+      0% {
+        transform: scale(1);
+        opacity: 0.7;
+      }
+      50% {
+        transform: scale(1.05);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 0.7;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ig-wrapper">
+    <div class="profile-top">
+      <img class="profile-img" src="https://xatimg.com/image/piUAIONvmDeb.jpg" alt="perfil">
+      <div class="profile-info">
+        <h2>тaкιѕ™<imgsrc="https://i.imgur.com/6zDwQne.png" width="16" alt="icon"></h2>
+        <div class="stats">
+          <strong>SN</strong> тaкιѕ &nbsp; <strong>ID</strong> 1543076189 &nbsp; <strong>Married</strong> `𝑪𝒐𝒄𝒂 𝑪𝒐𝒍𝒂~ ♡
+        </div>
+        <div class="desc">
+          <strong>Galería Pcback | Pstyle | Fondos | Gifs | Spaces | Logos | Más...</strong><br><br>
+        </div>
+        <a href="https://xat.com/wanderful" target="_blank" class="follow-link">
+          <div class="follow-btn">Wanderfull ♡</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="highlights">
+      <a href="https://xat.me/CocaCoLa" target="_blank" class="highlight-link">
+        <img src="https://xatimg.com/image/VnjHcArPcMiD.jpg" alt="igtv">
+      </a>
+      <div class="floating-box">
+        Porque una razón no basta para decirte cuanto TE AMO ♡. Lo que tengo claro es que en esta vida te regalaré todo lo que te mereces y que te haré ver todo lo que siento y significas.
+      </div>
+    </div>
+
+    <div class="gallery-container">
+      <div class="gallery">
+        <!-- Galería original intacta -->
+        <!-- ... todas las imágenes que ya tenías ... -->
+        <img src="https://xatimg.com/image/zoPltMHpM9Wx.gif" alt="img2">
+          <img src="https://xatimg.com/image/I3n7gjzif9bG.gif" alt="img3">
+          <img src="https://xatimg.com/image/nUnYp74Nh2MY.gif" alt="img4">
+          <img src="https://xatimg.com/image/AXfLo8mTfD3Q.gif" alt="img5">
+          <img src="https://xatimg.com/image/dOWwJ8JUlAof.gif" alt="img6">
+          <img src="https://xatimg.com/image/6POlOr9YkwUE.gif" alt="img7">
+          <img src="https://xatimg.com/image/9cfx0OkEfVdt.gif" alt="img8">
+          <img src="https://xatimg.com/image/FHquYUeZWMre.gif" alt="img9">
+          <img src="https://xatimg.com/image/Wic4Iz7Zi5CF.gif" alt="img1">
+          <img src="https://xatimg.com/image/CZKfnLi7QBcX.gif" alt="img2">
+          <img src="https://xatimg.com/image/Cwzafa3KTdLx.gif" alt="img3">
+          <img src="https://xatimg.com/image/RlkSWlMMOIC3.gif" alt="img4">
+          <img src="https://xatimg.com/image/vwg7btBB5Cdn.gif" alt="img5">
+          <img src="https://xatimg.com/image/XEI8YKILYU7p.gif" alt="img6">
+          <img src="https://xatimg.com/image/s9PU8dNuPFFj.gif" alt="img7">
+          <img src="https://xatimg.com/image/IFWzkDFUJTbj.gif" alt="img8">
+          <img src="https://xatimg.com/image/okPtF1QRuG1l.gif" alt="img9">
+          <img src="https://xatimg.com/image/0dDpjB6KqMlu.gif" alt="img9">
+          <img src="https://xatimg.com/image/N4C6bezXxwBs.gif" alt="img9">
+          <img src="https://xatimg.com/image/NtDsoD62xHhU.gif" alt="img9">
+          <img src="https://xatimg.com/image/SEj8eyV49aaL.png" alt="img9">
+          <img src="https://xatimg.com/image/XUEHWsL6W9Nr.png" alt="img9">
+          <img src="https://xatimg.com/image/3cy4zZnYPR70.png" alt="img9">
+          <img src="https://xatimg.com/image/P8QYMhWSsyex.png" alt="img9">
+          <img src="https://xatimg.com/image/At8QezIisLwC.png" alt="img9">
+          <img src="https://xatimg.com/image/X8JCt3OrBz5l.png" alt="img9">
+          <img src="https://xatimg.com/image/hnhe6ihJgRKo.png" alt="img9">
+          <img src="https://xatimg.com/image/uXm43Nv5G9cE.png" alt="img9">
+          <img src="https://xatimg.com/image/DIlUuZvHkDix.png" alt="img9">
+          <img src="https://xatimg.com/image/dJcVRyBfmRB1.png" alt="img9">
+          <img src="https://xatimg.com/image/yMWFFlMtXDV5.png" alt="img9">
+          <img src="https://xatimg.com/image/kV6homqu09Jg.png" alt="img9">
+          <img src="https://xatimg.com/image/RrvD8teZ2vYG.png" alt="img9">
+          <img src="https://xatimg.com/image/46tdpRZCrVj5.png" alt="img9">
+          <img src="https://xatimg.com/image/lsXJMlHi2JFl.png" alt="img9">
+          <img src="https://xatimg.com/image/BsDSkt3imAhx.png" alt="img9">
+          <img src="https://xatimg.com/image/jwo9xenoLvqj.png" alt="img9">
+          <img src="https://xatimg.com/image/er1D7CujDSnM.png" alt="img9">
+          <img src="https://xatimg.com/image/Yd4WxPoyeJPc.png" alt="img9">
+          <img src="https://xatimg.com/image/kbGyCgC0oeDl.png" alt="img9">
+          <img src="https://xatimg.com/image/OhfNtx3YOjQN.png" alt="img9">
+          <img src="https://xatimg.com/image/J0k3w9apzoap.png" alt="img9">
+          <img src="https://xatimg.com/image/rNaWQDP6JWaN.png" alt="img9">
+          <img src="https://xatimg.com/image/tVapfVzXfcaR.png" alt="img9">
+          <img src="https://xatimg.com/image/strOhwgirNs2.png" alt="img9">
+          <img src="https://xatimg.com/image/O4BpurTDnwwr.png" alt="img9">
+          <img src="https://xatimg.com/image/ZBJ8oww5BJEb.png" alt="img9">
+          <img src="https://xatimg.com/image/Xz0BJHV01vcu.png" alt="img9">
+          <img src="https://xatimg.com/image/oGYppprOwSJf.png" alt="img9">
+          <img src="https://xatimg.com/image/PaBMRZ5iVteJ.png" alt="img9">
+          <img src="https://xatimg.com/image/4ze6oGfxeFcL.png" alt="img9">
+          <img src="https://xatimg.com/image/njRLg1qh6rQK.png" alt="img9">
+          <img src="https://xatimg.com/image/MO8BkFjm46XS.png" alt="img9">
+          <img src="https://xatimg.com/image/eYT7VLMRNj5Q.png" alt="img9">
+          <img src="https://xatimg.com/image/JIMhT07ObU64.png" alt="img9">
+          <img src="https://xatimg.com/image/aRiBK8RkcsH1.png" alt="img9">
+          <img src="https://xatimg.com/image/3EF9U4PwRjZp.png" alt="img9">
+          <img src="https://xatimg.com/image/MlWPCQFYqhYx.png" alt="img9">
+          <img src="https://xatimg.com/image/qPNoML8OUcru.png" alt="img9">
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- Video YouTube invisible con sonido -->
+  <div id="yt-player" style="width: 0; height: 0; overflow: hidden;"></div>
+  <script>
+    var tag = document.createElement('script');
+    tag.src = "https://www.youtube.com/iframe_api";
+    var firstScriptTag = document.getElementsByTagName('script')[0];
+    firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+    var player;
+    function onYouTubeIframeAPIReady() {
+      player = new YT.Player('yt-player', {
+        height: '0',
+        width: '0',
+        videoId: '3MnyyOY5ZTY',
+        playerVars: {
+          autoplay: 1,
+          loop: 1,
+          playlist: '3MnyyOY5ZTY',
+          controls: 0,
+          disablekb: 1,
+          fs: 0,
+          modestbranding: 1,
+          rel: 0,
+          mute: 0
+        },
+        events: {
+          onReady: function (event) {
+            event.target.playVideo();
+          }
+        }
+      });
+    }
+  </script>
+
+  <!-- Modal para galería con flechas -->
+  <div id="modal" class="modal">
+    <span class="close">&times;</span>
+    <span class="nav-arrow prev">&#10094;</span>
+    <img class="modal-content" id="modal-img" alt="modal image">
+    <span class="nav-arrow next">&#10095;</span>
+  </div>
+
+  <script>
+    const modal = document.getElementById("modal");
+    const modalImg = document.getElementById("modal-img");
+    const closeBtn = document.querySelector(".close");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+    const galleryImgs = document.querySelectorAll(".gallery img");
+
+    let currentImgIndex = 0;
+
+    function showModal(index) {
+      currentImgIndex = index;
+      modal.style.display = "block";
+      modalImg.src = galleryImgs[index].src;
+    }
+
+    galleryImgs.forEach((img, index) => {
+      img.addEventListener("click", () => showModal(index));
+    });
+
+    closeBtn.onclick = () => {
+      modal.style.display = "none";
+    }
+
+    window.onclick = (e) => {
+      if (e.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+
+    prevBtn.onclick = () => {
+      currentImgIndex = (currentImgIndex - 1 + galleryImgs.length) % galleryImgs.length;
+      modalImg.src = galleryImgs[currentImgIndex].src;
+    }
+
+    nextBtn.onclick = () => {
+      currentImgIndex = (currentImgIndex + 1) % galleryImgs.length;
+      modalImg.src = galleryImgs[currentImgIndex].src;
+    }
+  </script>
+
+  <div class="credit">
+    By тaкιѕ™
+  </div>
+</body>
+</html>
